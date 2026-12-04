@@ -125,6 +125,11 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [QuickSafe: Targeted Hardening Against Memory Corruption](https://doi.org/10.1109/SP63933.2026.00085) - Targeted memory-corruption hardening with an ASan extension that traces faulting accesses to their originating allocations.
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2026-blue)
 
+- [N00B: Bounds Checking for the Masses](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - An LLVM-instrumented hybrid bounds checker for spatial memory safety in C/C++.
+  ![Conference](https://img.shields.io/badge/ACM_CCS-2026-a0501b)
+  [![Star](https://img.shields.io/github/stars/adriaanjacobs/N00B.svg?style=social&label=adriaanjacobs/N00B)](https://github.com/adriaanjacobs/N00B)
+
+
 - [PTSan](https://arxiv.org/abs/2607.19246) - A practical memory safety sanitizer for C/C++ with pointer-object authority.
   ![Conference](https://img.shields.io/badge/arxiv-2026-b31b1b)
 
