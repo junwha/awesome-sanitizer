@@ -115,7 +115,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [PSan](https://security.csl.toronto.edu/wp-content/uploads/2025/11/sxu_acsac2025_psan.pdf) - Hybrid metadata scheme for efficient pointer checking combining fat pointers and shadow memory.
   ![Conference](https://img.shields.io/badge/ACSAC-2025-1a85ff)
 
-- [NanoTag](https://arxiv.org/abs/2509.22027) - Systems support for efficient byte-granular overflow detection on ARM MTE.
+- [NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE](https://doi.org/10.1109/SP63933.2026.00231) - Byte-granular overflow detection on ARM MTE using software tripwires.
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2026-blue)
   [![Star](https://img.shields.io/github/stars/ice-rlab/nanotag.svg?style=social&label=ice-rlab/nanotag)](https://github.com/ice-rlab/nanotag)
 
@@ -124,6 +124,11 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 
 - [QuickSafe: Targeted Hardening Against Memory Corruption](https://doi.org/10.1109/SP63933.2026.00085) - Targeted memory-corruption hardening with an ASan extension that traces faulting accesses to their originating allocations.
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2026-blue)
+
+- [N00B: Bounds Checking for the Masses](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - An LLVM-instrumented hybrid bounds checker for spatial memory safety in C/C++.
+  ![Conference](https://img.shields.io/badge/ACM_CCS-2026-a0501b)
+  [![Star](https://img.shields.io/github/stars/adriaanjacobs/N00B.svg?style=social&label=adriaanjacobs/N00B)](https://github.com/adriaanjacobs/N00B)
+
 
 - [PTSan](https://arxiv.org/abs/2607.19246) - A practical memory safety sanitizer for C/C++ with pointer-object authority.
   ![Conference](https://img.shields.io/badge/arxiv-2026-b31b1b)
@@ -163,7 +168,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2023-red)
   [![Star](https://img.shields.io/github/stars/vusec/floatzone.svg?style=social&label=vusec/floatzone)](https://github.com/vusec/floatzone)
 
-- [MSET](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a088/21TfesaEHTy) - Evaluating the effectiveness of memory safety sanitizers
+- [Evaluating the Effectiveness of Memory Safety Sanitizers](https://doi.org/10.1109/SP61157.2025.00088) - MSET, a tool for systematically testing the bug-detection capabilities of memory safety sanitizers.
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2025-blue)
 
 - [QMSan](https://hexhive.epfl.ch/publications/files/25NDSS3.pdf) - QMSan: Efficiently Detecting Uninitialized Memory Errors During Fuzzing
@@ -292,7 +297,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [SuperCollider](https://dl.acm.org/doi/10.1145/3808339) - Scalable and effective data race detection for CUDA programs.
   ![Conference](https://img.shields.io/badge/ACM_PLDI-2026-8c5a2c)
 
-- [CuSafe](https://hongyi.lu/papers/cusafe-sec26.pdf) - Fast detection of memory safety vulnerabilities in CUDA programs.
+- [CuSafe: Capturing Memory Corruption on NVIDIA GPUs](https://www.usenix.org/conference/usenixsecurity26/presentation/lu-hongyi) - A deployable GPU sanitizer for detecting spatial and temporal memory corruption on commodity NVIDIA GPUs.
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2026-red)
 
 ---
@@ -338,11 +343,11 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2026-red)
   [![Star](https://img.shields.io/github/stars/os-sanitizer/os-sanitizer.svg?style=social&label=os-sanitizer/os-sanitizer)](https://github.com/os-sanitizer/os-sanitizer)
 
-- [Anota](https://www.ndss-symposium.org/ndss-paper/anota-identifying-business-logic-vulnerabilities-via-annotation-based-sanitization/) - Annotation-based sanitizer framework for detecting business logic vulnerabilities.
+- [Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization](https://www.ndss-symposium.org/ndss-paper/anota-identifying-business-logic-vulnerabilities-via-annotation-based-sanitization/) - A human-in-the-loop sanitizer that checks runtime behavior against user-provided application annotations.
   ![Conference](https://img.shields.io/badge/NDSS-2026-lightblue)
   [![Star](https://img.shields.io/github/stars/ANOTA-Sanitizer/ANOTA.svg?style=social&label=ANOTA-Sanitizer/ANOTA)](https://github.com/ANOTA-Sanitizer/ANOTA)
 
-- [Prεεmpt](https://www.ndss-symposium.org/ndss-paper/pr%CE%B5%CE%B5mpt-sanitizing-sensitive-prompts-for-llms/) - Sanitizing sensitive LLM prompts with format-preserving encryption and metric differential privacy.
+- [Prεεmpt: Sanitizing Sensitive Prompts for LLMs](https://www.ndss-symposium.org/ndss-paper/pr%CE%B5%CE%B5mpt-sanitizing-sensitive-prompts-for-llms/) - Sanitizing sensitive LLM prompts with format-preserving encryption and metric differential privacy.
   ![Conference](https://img.shields.io/badge/NDSS-2026-lightblue)
   [![Star](https://img.shields.io/github/stars/danshumaan/preempt.svg?style=social&label=danshumaan/preempt)](https://github.com/danshumaan/preempt)
 
