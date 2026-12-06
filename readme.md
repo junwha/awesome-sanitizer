@@ -32,13 +32,13 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 ### Address Sanity
 
 - [AddressSanitizer (Paper)](https://www.usenix.org/system/files/conference/atc12/atc12-final39.pdf) - A fast address sanity checker.
-  ![Conference](https://img.shields.io/badge/USENIX_ATC-2022-red)
+  ![Conference](https://img.shields.io/badge/USENIX_ATC-2012-red)
   - [AddressSanitizer (Clang Documentation)](https://clang.llvm.org/docs/AddressSanitizer.html) - Official Clang (LLVM) docs for Address Sanitizer.  
   - [wiki/AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer) - Address Sanitizer page in Google sanitizers wiki.  
   - [HOWTO: Use Address Sanitizer](https://www.osc.edu/resources/getting_started/howto/howto_use_address_sanitizer) - Basic usage tutorial for Address Sanitizer.
 
 - [ASAN--](https://www.usenix.org/conference/usenixsecurity22/presentation/zhang-yuchen) - Debloating Address Sanitizer.
-  ![Conference](https://img.shields.io/badge/USENIX_SEC-2012-red)
+  ![Conference](https://img.shields.io/badge/USENIX_SEC-2022-red)
   [![Star](https://img.shields.io/github/stars/junxzm1990/ASAN--.svg?style=social&label=junxzm1990/ASAN--)](https://github.com/junxzm1990/ASAN--)
 
 - [FuZZan](https://www.usenix.org/conference/atc20/presentation/jeon) - Efficient sanitizer metadata design for fuzzing.
@@ -54,8 +54,8 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
   [![Star](https://img.shields.io/github/stars/HexHive/retrowrite.svg?style=social&label=HexHive/retrowrite)](https://github.com/HexHive/retrowrite)
 
 - [SafePM](https://dl.acm.org/doi/10.1145/3492321.3519574) - A sanitizer for persistent memory.
-    ![Conference](https://img.shields.io/badge/ACM_EUROSYS-2022-green)
-    [![Star](https://img.shields.io/github/stars/TUM-DSE/safepm.svg?style=social&label=TUM-DSE/safepm)](https://github.com/TUM-DSE/safepm)
+  ![Conference](https://img.shields.io/badge/ACM_EUROSYS-2022-green)
+  [![Star](https://img.shields.io/github/stars/TUM-DSE/safepm.svg?style=social&label=TUM-DSE/safepm)](https://github.com/TUM-DSE/safepm)
 
 - [BoKASAN](https://www.usenix.org/conference/usenixsecurity23/presentation/cho) - Binary-only Kernel Address Sanitizer for effective kernel fuzzing.
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2023-red)
@@ -97,7 +97,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2025-blue)
   [![Star](https://img.shields.io/github/stars/S2-Lab/CMASan.svg?style=social&label=S2-Lab/CMASan)](https://github.com/S2-Lab/CMASan)
 
-- [DFirmSan](https://www.sciencedirect.com/science/article/pii/S0167404825001567?casa_token=2yJobOJo0_IAAAAA:SqBqM9nbyqtIQ2el6rhlDX5lJRv-rhbDZwuMXAOwHbnul4TTyat9d6eFwRDW-E7g3ZKbyAI_7TUY) - DFirmSan: A lightweight dynamic memory sanitizer for Linux-based firmware
+- [DFirmSan](https://www.sciencedirect.com/science/article/pii/S0167404825001567) - A lightweight dynamic memory sanitizer for Linux-based firmware
   ![Conference](https://img.shields.io/badge/ELSEVIER_C&S-2025-orange)
   [![Star](https://img.shields.io/github/stars/dierye/dfirmsan.svg?style=social&label=dierye/dfirmsan)](https://github.com/dierye/dfirmsan)
 
@@ -122,10 +122,10 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [FPN](https://www.ndss-symposium.org/ndss-paper/fast-pointer-nullification-for-use-after-free-prevention/) - Compiler-instrumented use-after-free prevention via fast pointer nullification at region-level metadata.
   ![Conference](https://img.shields.io/badge/NDSS-2026-lightblue)
 
-- [QuickSafe: Targeted Hardening Against Memory Corruption](https://doi.org/10.1109/SP63933.2026.00085) - Targeted memory-corruption hardening with an ASan extension that traces faulting accesses to their originating allocations.
+- [QuickSafe](https://doi.org/10.1109/SP63933.2026.00085) - Targeted Hardening Against Memory Corruption
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2026-blue)
 
-- [N00B: Bounds Checking for the Masses](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - An LLVM-instrumented hybrid bounds checker for spatial memory safety in C/C++.
+- [N00B](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - Bounds Checking for the Masses
   ![Conference](https://img.shields.io/badge/ACM_CCS-2026-a0501b)
   [![Star](https://img.shields.io/github/stars/adriaanjacobs/N00B.svg?style=social&label=adriaanjacobs/N00B)](https://github.com/adriaanjacobs/N00B)
 
@@ -171,7 +171,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [MSET](https://doi.org/10.1109/SP61157.2025.00088) - Evaluating the Effectiveness of Memory Safety Sanitizers
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2025-blue)
 
-- [QMSan](https://hexhive.epfl.ch/publications/files/25NDSS3.pdf) - QMSan: Efficiently Detecting Uninitialized Memory Errors During Fuzzing
+- [QMSan](https://hexhive.epfl.ch/publications/files/25NDSS3.pdf) - Efficiently Detecting Uninitialized Memory Errors During Fuzzing
   ![Conference](https://img.shields.io/badge/NDSS-2025-lightblue)
   [![Star](https://img.shields.io/github/stars/heinzeen/qmsan.svg?style=social&label=heinzeen/qmsan)](https://github.com/heinzeen/qmsan)
 
@@ -289,10 +289,10 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 
 - [TritonSan](http://github.com/microsoft/triton-shared/blob/main/triton-san/doc/triton-conf-2025-poster.pdf) - Toward Precise Debugging of Triton Kernels via LLVM Sanitizers
   ![Microsoft](https://img.shields.io/badge/Microsoft-f25022)
-  [![Star](https://img.shields.io/github/stars/heinzeen/qmsan.svg?style=social&label=microsoft/triton-shared)](https://github.com/microsoft/triton-shared/blob/main/triton-san/README.md)
+  [![Star](https://img.shields.io/github/stars/microsoft/triton-shared.svg?style=social&label=microsoft/triton-shared)](https://github.com/microsoft/triton-shared/blob/main/triton-san/README.md)
 
 - [Triton-Sanitizer](https://dl.acm.org/doi/abs/10.1145/3779212.3790241) - A Fast and Device-Agnostic Memory Sanitizer for Triton with Rich Diagnostic Context
- ![Conference](https://img.shields.io/badge/ACM_ASPLOS-2026-9163aa)
+  ![Conference](https://img.shields.io/badge/ACM_ASPLOS-2026-9163aa)
 
 - [SuperCollider](https://dl.acm.org/doi/10.1145/3808339) - Scalable and effective data race detection for CUDA programs.
   ![Conference](https://img.shields.io/badge/ACM_PLDI-2026-8c5a2c)
@@ -322,7 +322,7 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [WBSan](https://dl.acm.org/doi/abs/10.1145/3696410.3714622) - WebAssembly Bug Detection for Sanitization and Binary-Only Fuzzing
   [![Transaction](https://img.shields.io/badge/IEEE_WWW-2025-blue)](https://dl.acm.org/doi/proceedings/10.1145/3696410)
 
-- [MileSan: Detecting Exploitable Microarchitectural Leakage via Differential Hardware-Software Taint Tracking](https://dl.acm.org/doi/10.1145/3719027.3765066) - RTL sanitizer for detecting exploitable microarchitectural information leakage using differential hardware-software taint tracking.
+- [MileSan](https://dl.acm.org/doi/10.1145/3719027.3765066) - Detecting Exploitable Microarchitectural Leakage via Differential Hardware-Software Taint Tracking
   ![Conference](https://img.shields.io/badge/ACM_CCS-2025-a0501b)
   [![Star](https://img.shields.io/github/stars/comsec-group/milesan-docker.svg?style=social&label=comsec-group/milesan-docker)](https://github.com/comsec-group/milesan-docker)
 
@@ -342,6 +342,10 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [OS-Sanitizer](https://www.usenix.org/conference/usenixsecurity26/presentation/crump) - System-wide latent defect inference in Linux applications using eBPF.
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2026-red)
   [![Star](https://img.shields.io/github/stars/os-sanitizer/os-sanitizer.svg?style=social&label=os-sanitizer/os-sanitizer)](https://github.com/os-sanitizer/os-sanitizer)
+
+- [SemSan](https://www.usenix.org/conference/woot26/presentation/sanft) - A Configurable Sanitizer for Detecting System-Level Semantic Bugs
+  ![Conference](https://img.shields.io/badge/USENIX_WOOT-2026-red)
+  [![Star](https://img.shields.io/github/stars/AutoSecLab/SemanticSanitizer.svg?style=social&label=AutoSecLab/SemanticSanitizer)](https://github.com/AutoSecLab/SemanticSanitizer)
 
 - [Anota](https://www.ndss-symposium.org/ndss-paper/anota-identifying-business-logic-vulnerabilities-via-annotation-based-sanitization/) - Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization
   ![Conference](https://img.shields.io/badge/NDSS-2026-lightblue)
