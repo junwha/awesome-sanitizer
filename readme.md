@@ -125,6 +125,10 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 - [QuickSafe](https://doi.org/10.1109/SP63933.2026.00085) - Targeted Hardening Against Memory Corruption
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2026-blue)
 
+- [TAGShield](https://dl.acm.org/doi/10.1145/3779208.3785279) - Persistent Tagging for Robust Stack Memory Error Protection
+  ![Conference](https://img.shields.io/badge/ACM_Asia_CCS-2026-a0501b)
+  [![Star](https://img.shields.io/github/stars/MicheleGrisafi/TAGshield.svg?style=social&label=MicheleGrisafi/TAGshield)](https://github.com/MicheleGrisafi/TAGshield)
+
 - [N00B](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - Bounds Checking for the Masses
   ![Conference](https://img.shields.io/badge/ACM_CCS-2026-a0501b)
   [![Star](https://img.shields.io/github/stars/adriaanjacobs/N00B.svg?style=social&label=adriaanjacobs/N00B)](https://github.com/adriaanjacobs/N00B)
@@ -244,6 +248,9 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 
 - [SafeFFI](https://www.usenix.org/conference/usenixsecurity26/presentation/braunsdorf) - Efficient sanitization at the boundary between safe and unsafe code in Rust and mixed-language applications.
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2026-red)
+
+- [RunaSan](https://doi.org/10.1145/3828523.3857072) - A Rust-Native Sanitizer for Precise and Context-Sensitive Sanitization
+  ![Conference](https://img.shields.io/badge/ACM_ATC-2026-red)
 
 ### Undefined Behavior
 
