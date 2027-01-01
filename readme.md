@@ -129,6 +129,17 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
   ![Conference](https://img.shields.io/badge/ACM_Asia_CCS-2026-a0501b)
   [![Star](https://img.shields.io/github/stars/MicheleGrisafi/TAGshield.svg?style=social&label=MicheleGrisafi/TAGshield)](https://github.com/MicheleGrisafi/TAGshield)
 
+- [SubSan](https://doi.org/10.1145/3828523.3857103) - Efficient Memory Error Detection via Subtraction Checks
+  ![Conference](https://img.shields.io/badge/ACM_ATC-2026-red)
+  [![Star](https://img.shields.io/github/stars/cslab-pnu/SubSan.svg?style=social&label=cslab-pnu/SubSan)](https://github.com/cslab-pnu/SubSan)
+
+- [DESAN](https://doi.org/10.1145/3828523.3857029) - READ/WRITE-Aware Redundant Sanitizer Check Elimination
+  ![Conference](https://img.shields.io/badge/ACM_ATC-2026-red)
+  [![Star](https://img.shields.io/github/stars/YunlongXing/DESAN.svg?style=social&label=YunlongXing/DESAN)](https://github.com/YunlongXing/DESAN)
+
+- [Understanding the Performance-Effectiveness Trade-Offs of AddressSanitizer in Real-World Programs: An Empirical Study](https://doi.org/10.1145/3832783.3834469)
+  ![Conference](https://img.shields.io/badge/IEEE_ASE-2026-blue)
+
 - [N00B](https://people.cs.kuleuven.be/~stijn.volckaert/papers/2026_CCS_NOOB.pdf) - Bounds Checking for the Masses
   ![Conference](https://img.shields.io/badge/ACM_CCS-2026-a0501b)
   [![Star](https://img.shields.io/github/stars/adriaanjacobs/N00B.svg?style=social&label=adriaanjacobs/N00B)](https://github.com/adriaanjacobs/N00B)
@@ -158,6 +169,9 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 
 - [HawkSet](https://dl.acm.org/doi/10.1145/3689031.3717477) - Automatic and efficient concurrent persistent memory bug detection via lockset analysis.
   ![Conference](https://img.shields.io/badge/ACM_EUROSYS-2025-green)
+
+- [Instrumentation Optimization for Practical Dynamic Race Detection](https://doi.org/10.1145/3828523.3857050)
+  ![Conference](https://img.shields.io/badge/ACM_ATC-2026-red)
 
 ### Uninitialized Reads
 
@@ -345,6 +359,13 @@ Sanitizers are dynamic tools that detect software bugs through compiler instrume
 
 - [Resolution Without Dissent](https://doi.org/10.1109/SP61157.2025.00004) - In-path per-query DNS sanitization to defeat surreptitious communication.
   ![Conference](https://img.shields.io/badge/IEEE_S&P-2025-blue)
+
+- [SAND](https://doi.org/10.1109/ICSE55347.2025.00187) - Decoupling Sanitization from Fuzzing for Low Overhead
+  ![Conference](https://img.shields.io/badge/IEEE_ICSE-2025-blue)
+  [![Star](https://img.shields.io/github/stars/wtdcode/sand-aflpp.svg?style=social&label=wtdcode/sand-aflpp)](https://github.com/wtdcode/sand-aflpp)
+
+- [FUZZItizer](https://doi.org/10.1145/3779208.3806078) - Hardware Sanitizer-Assisted Fuzzing for Automated SoC Vulnerability Detection
+  ![Conference](https://img.shields.io/badge/ACM_Asia_CCS-2026-a0501b)
 
 - [OS-Sanitizer](https://www.usenix.org/conference/usenixsecurity26/presentation/crump) - System-wide latent defect inference in Linux applications using eBPF.
   ![Conference](https://img.shields.io/badge/USENIX_SEC-2026-red)
